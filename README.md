@@ -31,7 +31,7 @@ python main.py
    - **Riwayat & Export CSV:** filter berdasarkan tanggal atau kata kunci, lihat detail item & preview ulang struk, serta export **Ringkasan Transaksi** atau **Detail Item** ke file `.csv`.
 
 ## Struktur Data CSV (`data/`)
-
+Akan otomatis di-create ketika dijalankan pertama kali
 - `data/produk.csv` — daftar barang dan stok
 - `data/users.csv` — daftar akun Admin & Kasir (password terenkripsi hash SHA-256 + salt)
 - `data/transaksi.csv` — ringkasan transaksi
